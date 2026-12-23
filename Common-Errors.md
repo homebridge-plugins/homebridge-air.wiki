@@ -14,8 +14,8 @@ If the plugin cannot start or log in:
 
 ## Common Log Messages
 
-- **"Empty response body received ... no air quality data is available for your location"** - the provider has no station near the location you entered. Check the zip code or the latitude and longitude. AirNow only looks for stations up to 50 miles away.
-- **"API rate limit reached ... Using cached data"** - the provider limits how often you can ask. Raise the **Refresh Rate** in the settings.
+- **"AirNow API Error - no air quality data returned for your location"** / **"Empty response body received ... no air quality data is available for your location"** - the provider has no station near the location you entered. Check the zip code or the latitude and longitude. AirNow only looks for stations up to 50 miles away.
+- **"API rate limit reached ... Using cached data"** - the plugin makes at most 60 requests an hour for each location, to stay within the provider's limits. Raise the **Refresh Rate** in the settings.
 - **"AirNow requires either (zipCode + city) or (latitude + longitude)"** / **"AQICN requires either city/station path/URL or (latitude + longitude)"** - the location is incomplete. Fill in one of the two combinations for your provider.
 
 ## Getting More Help
