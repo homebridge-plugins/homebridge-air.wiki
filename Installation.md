@@ -18,7 +18,7 @@ If you use the Homebridge UI then a configuration screen will appear after insta
 
 1. Obtain an API key from [AirNow](https://docs.airnowapi.org/account/request/) or [Aqicn](https://aqicn.org/data-platform/token/) as applicable for your location.
 2. Enter your provider, API key, city and location details in the plugin settings.
-   - City names can be ambiguous, so also enter your latitude and longitude for accuracy (4 decimal places is sufficient). AirNow also requires your zip code.
+   - City names can be ambiguous, so latitude and longitude are more accurate (4 decimal places is enough). For AirNow, enter either your latitude and longitude, or your zip code and city.
 3. Click **Save** and restart Homebridge.
 
 See the [[Configuration]] page for JSON configuration templates and other optional settings if editing the configuration manually.
